@@ -1,1 +1,1 @@
-# Välkommen till (append namn)!
+# Välkommen till (appens namn)!
