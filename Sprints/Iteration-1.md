@@ -27,4 +27,4 @@ Denna iteration vill jag fokusera på att göra en översiktlig projektplan i fo
 
 ## Projektplanering v 15
 
-![Prijektplanering_v15](bilder/Projektplanering_v15.jpg)
+![Projektplanering_v15](Projektplanering_v15.jpg)
