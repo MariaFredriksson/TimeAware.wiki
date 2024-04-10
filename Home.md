@@ -1,1 +1,1 @@
-# Välkommen till (appens namn)!
+# Välkommen till TimeAware!
