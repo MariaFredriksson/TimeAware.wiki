@@ -18,4 +18,6 @@ När detta är inskrivet så blir dessa olika punkter till underklockor som visa
 
 Om en är snabb på på huvudräkning kanske en märkte att i exemplet som jag nyss gick igenom så var det bara 1 timme och 35 minuter med uppgifter, men mötet var ju om 2 timmar. Och då kommer det automatiskt upp en till underklocka på de resterande 25 minuterna, som en kan göra till en uppgift också om en vill. Denna underklocka blir då den som aktivt tickar ner tillsammans med huvudklockan, och när denna underklocka är slut så hörs ett alarm, och en får veta att nu bör du börja med uppgiften “Förbereda frågor inför mötet” och så börjar denna klocka att ticka ner. Och när den sedan är slut så ljuder alarmet igen, och en får veta att nu bör du börja med uppgiften “Äta” och så börjar den klockan att ticka ner, osv. 
 
-Så genom denna app hoppas jag att kunna ge en klarhet i tidsblindheten och att tid ska kunna göras till ens vän, och inte behöva vara ens fiende.
+Så genom denna app hoppas jag att kunna ge en klarhet i tidsblindheten och du ska kunna gå från att känna dig time blind till att bli time aware.
+
+Tack!
