@@ -10,20 +10,25 @@ Denna iteration vill jag fokusera på att göra en översiktlig projektplan i fo
 
 | Uppgift                            | Krav | Teststatus | Skattad tid (h) | Verklig tid (h) |
 |------------------------------------|------|------------|-----------------|-----------------|
-| Projektplanering                   |      |            | 4               |                 |
-| Sprintplanering                    |      |            | 1               |                 |
-| Kravbearbetning                    |      |            | 1               |                 |
-| Undersöka liknande produkter       |      |            | 1               |                 |
-| Kundmöte                           |      |            | 1               |                 |
-| Researcha tekniker för mobilapp    |      |            | 2               |                 |
-| Koda huvudtimer prototyp           |      |            | 5               |                 |
-| Koda ljudande larm                 |      |            | 2               |                 |
-| Skriva testrapport                 |      |            | 1               |                 |
-| Kollegiala diskussioner            |      |            | 4               |                 |
-| Stand-up och handledning           |      |            | 3               |                 |
-| **Summerad tid denna iteration**   |      |            | **25**          | **0**           |
+| Projektplanering                   |      |            | 4               | 3               |
+| Sprintplanering                    |      |            | 1               | 2               |
+| Kravbearbetning                    |      |            | 1               | 2               |
+| Undersöka liknande produkter       |      |            | 1               | 0               |
+| Kundmöte                           |      |            | 1               | 0               |
+| Researcha tekniker för mobilapp    |      |            | 2               | 2               |
+| Koda huvudtimer prototyp           |      |            | 5               | 4               |
+| Koda ljudande larm                 |      |            | 2               | 2               |
+| Skriva testrapport                 |      |            | 1               | 0               |
+| Kollegiala diskussioner            |      |            | 4               | 1               |
+| Stand-up och handledning           |      |            | 3               | 3               |
+| Testa React Native + felsökning    |      |            | 0               | 3               |
+| Fräsha upp kunskaper i React.js    |      |            | 0               | 1               |
+| Brainstorma namn på appen          |      |            | 0               | 2               |
+| Bråka med issues på GitHub         |      |            | 0               | 1               |
+| **Summerad tid denna iteration**   |      |            | **25**          | **26**          |
 | **Tid sedan föregående iteration** |      |            |                 | **42**          |
-| **Total tid i projektet**          |      |            |                 | **42**          |
+| **Total tid i projektet**          |      |            |                 | **68**          |
+
 
 ## Projektplanering v 15
 
