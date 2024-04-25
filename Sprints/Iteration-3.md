@@ -19,9 +19,10 @@ Har inte så mycket tid för projektet under denna iteration, så får bara för
 | Kollegiala diskussioner        |      |            | 2               | 2               |
 | Visa en timer från start       |      |            | 0               | 1               |
 | Fixa knappfärgerna             | #35  |            | 0               | 1               |
-| **Summerad tid denna iteration**|     |            | **15**          | **14**          |
+|Skapa pop-upp-ruta (modal)      |      |            | 0               | 2               |
+| **Summerad tid denna iteration**|     |            | **15**          | **16**          |
 | **Tid sedan föregående iteration** |  |            |                 | **86**          |
-| **Total tid i projektet**      |      |            |                 | **100**         |
+| **Total tid i projektet**      |      |            |                 | **102**         |
 
 
 
