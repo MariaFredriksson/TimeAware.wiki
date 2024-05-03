@@ -10,14 +10,14 @@ Denna vecka kommer i huvudsak ägnas åt att börja skriva på uppsatsen. Därti
 
 | Uppgift                        | Krav                  | Teststatus           | Skattad tid (h) | Verklig tid (h) |
 |--------------------------------|-----------------------|----------------------|-----------------|-----------------|
-| Uppsatsskrivning               |                       |                      | 12              | 11              |
+| Uppsatsskrivning               |                       |                      | 12              | 13              |
 | Delleverans till kund          |                       |                      | 2               | 2               |
 | Sprintplanering                |                       |                      | 1               | 1               |
 | Stand-up och handledning       |                       |                      | 3               | 3               |
-| Kollegiala diskussioner        |                       |                      | 2               | 1               |
-| **Summerad tid denna iteration**|     |            | **20**          | **18**          |
+| Kollegiala diskussioner        |                       |                      | 2               | 3               |
+| **Summerad tid denna iteration**|     |            | **20**          | **22**          |
 | **Tid sedan föregående iteration** |  |            |                 | **102**          |
-| **Total tid i projektet**      |      |            |                 | **120**         |
+| **Total tid i projektet**      |      |            |                 | **124**         |
 
 
 ## Projektplanering v 18
