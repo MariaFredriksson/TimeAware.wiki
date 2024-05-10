@@ -13,13 +13,13 @@ Denna iteration ska jag fortsätta skriva på uppsatsen, men även fixa lite av 
 | Uppsatsskrivning               |      |            | 8               | 8               |
 | Vid timers slut: visa text + stop |   |            | 2               | 3               |
 | Input-validering               |      |            | 2               | 0               |
-| Bug-fixar                      |      |            | 2               | 1               |
+| Bug-fixar                      |      |            | 2               | 3               |
 | Sprintplanering                |      |            | 1               | 2               |
 | Stand-up och handledning       |      |            | 3               | 3               |
 | Kollegiala diskussioner        |      |            | 2               | 3               |
-| **Summerad tid denna iteration**|     |            | **20**          | **20**          |
+| **Summerad tid denna iteration**|     |            | **20**          | **22**          |
 | **Tid sedan föregående iteration** |  |            |                 | **124**         |
-| **Total tid i projektet**      |      |            |                 | **144**         |
+| **Total tid i projektet**      |      |            |                 | **146**         |
 
 
 ## Projektplanering v 19
