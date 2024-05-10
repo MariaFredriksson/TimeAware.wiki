@@ -24,7 +24,7 @@
 - [Iteration 2](Iteration-2)
 - [Iteration 3](Iteration-3)
 - [Iteration 4](Iteration-4)
-<!-- - [Iteration 5](Iteration-5) -->
+- [Iteration 5](Iteration-5)
 <!-- - [Iteration 6](Iteration-6) -->
 <!-- - [Iteration 7](Iteration-7) -->
 <!-- - [Iteration 8](Iteration-8) -->
