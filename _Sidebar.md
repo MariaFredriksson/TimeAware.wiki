@@ -7,8 +7,9 @@
 - [Arkitektur och systemdesgin](Arkitektur-&-systemdesign) -->
 - [Pitch](Pitch)
 - [Kravspecifikation](Kravspecifikation)
+- [Testspecifikation](Testspecifikation)
 
-### Testning
+<!-- ### Testning -->
 <!-- - [Testöversikt](Testning/Testöversikt)
 - [Testspecifikation](Testning/Testspecifikation)
 - [Testrapport iteration 1-4](Testning/Testrapport-iteration-1-till-4)
@@ -30,7 +31,7 @@
 <!-- - [Iteration 8](Iteration-8) -->
 
 ## Applikationen
-<!-- - [Källkod](Källkod)
-- [Driftsatt applikation](Driftsatt-applikation)
-- [Demonstrationsfilm](Demonstrationsfilm) -->
+<!-- - [Källkod](Källkod) -->
+<!-- - [Driftsatt applikation](Driftsatt-applikation) -->
+<!-- - [Demonstrationsfilm](Demonstrationsfilm) -->
 
