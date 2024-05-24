@@ -8,7 +8,7 @@ TimeAware syftar till att förbättra användarnas förmåga att planera och han
 
 ## Dokumentation
 
-- [Uppsats](Uppsats): Läs den fullständiga uppsatsen som beskriver hela utvecklingsprocessen bakom TimeAware.
+- [Uppsats](https://drive.google.com/file/d/1QglKO2yH-kT6uH6lQkW3t86dTCD_cr3K/view): Läs den fullständiga uppsatsen som beskriver hela utvecklingsprocessen bakom TimeAware.
 - [Pitch](Pitch): En översikt av projektets syfte och nyttan med applikationen.
 - [Kravspecifikation](Kravspecifikation): En detaljerad lista över de funktionella och icke-funktionella kraven för TimeAware.
 - [Testspecifikation](Testspecifikation): En beskrivning av de tester som utförts för att validera applikationens funktionalitet och tillförlitlighet.
