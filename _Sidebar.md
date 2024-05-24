@@ -1,7 +1,7 @@
 ## [Startsida](home)
 
 ### Dokumentation
-<!-- - [Uppsats](Uppsats) -->
+- [Uppsats](https://drive.google.com/file/d/1QglKO2yH-kT6uH6lQkW3t86dTCD_cr3K/view)
 - [Pitch](Pitch)
 - [Kravspecifikation](Kravspecifikation)
 - [Testspecifikation](Testspecifikation)
@@ -15,7 +15,7 @@
 - [Iteration 4](Iteration-4)
 - [Iteration 5](Iteration-5)
 - [Iteration 6](Iteration-6)
-<!-- - [Iteration 7](Iteration-7) -->
+- [Iteration 7](Iteration-7)
 <!-- - [Iteration 8](Iteration-8) -->
 
 ## Applikationen
