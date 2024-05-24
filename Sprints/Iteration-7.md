@@ -13,15 +13,15 @@ Denna iteration kommer fokus att läggas på att skriva opponering, förbättra 
 | Sprintplanering                     |      |            | 1               | 1               |
 | Skriva opponering                   |      |            | 5               | 3               |
 | Förbättra uppsats utefter opponering|      |            | 5               | 4               |
-| Förbereda presentationen            |      |            | 5               |                |
+| Förbereda presentationen            |      |            | 5               | 3               |
 | Skriva README                       |      |            | 2               | 2               |
 | Fixa smågrejer                      |      |            | 3               | 2               |
-| Stand-up och handledning            |      |            | 3               | 3               |
-| Kollegiala diskussioner             |      |            | 2               | 1               |
+| Stand-up och handledning            |      |            | 3               | 2               |
+| Kollegiala diskussioner             |      |            | 2               | 2               |
 | Skriva startsidan för wikin         |      |            | 0               | 1               |
-| **Summerad tid denna iteration**    |      |            | **26**          | **17**          |
+| **Summerad tid denna iteration**    |      |            | **26**          | **20**          |
 | **Tid sedan föregående iteration**  |      |            |                 | **178**         |
-| **Total tid i projektet**           |      |            |                 | **195**         |
+| **Total tid i projektet**           |      |            |                 | **198**         |
 
 
 ## Projektplanering v 21
